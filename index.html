@@ -31,6 +31,19 @@ nav.main a:hover,nav.main a[aria-current="page"]{background:rgba(255,255,255,.12
 .btn{display:inline-block;background:var(--gold-bg);color:#1a1a1a!important;text-decoration:none;padding:11px 18px;border-radius:8px;border:0;cursor:pointer;font:inherit;font-weight:700;font-size:.95rem}
 .btn.alt{background:transparent;color:#fff!important;border:2px solid #fff}
 .btn.navy{background:var(--navy);color:#fff!important}
+.sr-only{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.site-search{position:relative;display:flex;gap:6px;align-items:center}
+.site-search input{font:inherit;font-size:.9rem;padding:8px 10px;border-radius:6px;border:1px solid #3c5366;background:#24384b;color:#fff;width:220px;max-width:40vw}
+.site-search input::placeholder{color:#b9c8d5}
+.site-search button{font:inherit;font-size:.9rem;padding:8px 12px;border-radius:6px;border:1px solid #3c5366;background:transparent;color:#fff;cursor:pointer}
+.q-results{position:absolute;top:calc(100% + 8px);right:0;width:min(420px,90vw);max-height:60vh;overflow-y:auto;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 30px rgba(0,0,0,.25);padding:8px;z-index:20}
+.q-results[hidden]{display:none}
+.q-results a{display:block;padding:10px;border-radius:6px;color:var(--navy);text-decoration:none}
+.q-results a:hover,.q-results a:focus{background:var(--soft)}
+.q-results strong{display:block;font-size:.95rem}
+.q-results span{display:block;font-size:.84rem;color:var(--muted)}
+.q-results .none{padding:10px;color:var(--muted);font-size:.9rem}
+@media (max-width:760px){.site-search{width:100%}.site-search input{flex:1;width:auto;max-width:none}.q-results{left:0;right:auto;width:100%}}
 .draft{background:#fff4d6;color:#5a4300;border-bottom:1px solid #f0d78a;font-size:.88rem;padding:8px 0;text-align:center}
 section.view{padding:60px 0}
 section.view[hidden]{display:none}
@@ -143,6 +156,12 @@ footer.site li{margin-bottom:6px}
         <li><a href="#contact" data-nav="contact">Contact</a></li>
       </ul>
     </nav>
+    <form class="site-search" role="search" id="site-search" autocomplete="off">
+      <label for="q" class="sr-only">Search the site</label>
+      <input id="q" type="search" placeholder="Search services, tools, courses" maxlength="120">
+      <button type="submit" aria-label="Search">Search</button>
+      <div id="q-results" class="q-results" role="region" aria-label="Search results" hidden></div>
+    </form>
     <a class="btn" href="#book">Start an enquiry</a>
   </div>
 </header>
@@ -787,6 +806,74 @@ footer.site li{margin-bottom:6px}
       setTimeout(function(){ if(bot.hidden){ openBot(); } try{ localStorage.setItem('bot-seen','1'); }catch(err){} }, 1500);
     }
   } catch(err){ /* storage unavailable: no automatic greeting */ }
+
+  /* ---------- Site search: builds an index from the page's own headings and cards ---------- */
+  var sIndex = [];
+  function buildIndex(){
+    sIndex = [];
+    document.querySelectorAll('section.view').forEach(function(sec){
+      var view = sec.getAttribute('data-view');
+      var h2 = sec.querySelector('h2');
+      sIndex.push({title: h2 ? h2.textContent.trim() : view, text: sec.textContent.replace(/\s+/g,' ').trim(), href: '#' + view});
+      sec.querySelectorAll('h3[id]').forEach(function(h){
+        sIndex.push({title: h.textContent.trim(), text: h.textContent.trim(), href: '#' + h.id});
+      });
+      sec.querySelectorAll('.card').forEach(function(card){
+        var h = card.querySelector('h3');
+        if(!h){ return; }
+        var target = h.id ? '#' + h.id : '#' + view;
+        sIndex.push({title: h.textContent.trim(), text: card.textContent.replace(/\s+/g,' ').trim(), href: target});
+      });
+    });
+  }
+  function snippet(text, words){
+    var lower = text.toLowerCase(), pos = -1;
+    for(var i = 0; i < words.length; i++){ var p = lower.indexOf(words[i]); if(p !== -1 && (pos === -1 || p < pos)){ pos = p; } }
+    var start = Math.max(0, pos - 50);
+    return (start > 0 ? '… ' : '') + text.slice(start, start + 140) + (text.length > start + 140 ? ' …' : '');
+  }
+  function runSearch(raw){
+    var box = document.getElementById('q-results');
+    box.textContent = '';
+    var words = raw.toLowerCase().split(/\s+/).filter(Boolean);
+    if(!words.length){ box.hidden = true; return; }
+    var seen = {}, hits = [];
+    sIndex.forEach(function(item){
+      var t = item.text.toLowerCase();
+      if(words.every(function(w){ return t.indexOf(w) !== -1; }) && !seen[item.href + item.title]){
+        seen[item.href + item.title] = true;
+        hits.push(item);
+      }
+    });
+    hits = hits.slice(0, 12);
+    if(!hits.length){
+      var none = document.createElement('div'); none.className = 'none';
+      none.textContent = 'No matches. Try a shorter word, or browse the Tools and Library pages.';
+      box.appendChild(none);
+    } else {
+      hits.forEach(function(item){
+        var a = document.createElement('a'); a.href = item.href;
+        var strong = document.createElement('strong'); strong.textContent = item.title;
+        var sp = document.createElement('span'); sp.textContent = snippet(item.text, words);
+        a.appendChild(strong); a.appendChild(sp);
+        a.addEventListener('click', function(){ box.hidden = true; document.getElementById('q').value = ''; });
+        box.appendChild(a);
+      });
+    }
+    box.hidden = false;
+  }
+  buildIndex();
+  document.getElementById('site-search').addEventListener('submit', function(e){
+    e.preventDefault();
+    runSearch(document.getElementById('q').value.trim());
+  });
+  document.getElementById('q').addEventListener('input', function(e){ runSearch(e.target.value.trim()); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ document.getElementById('q-results').hidden = true; }
+  });
+  document.addEventListener('click', function(e){
+    if(!document.getElementById('site-search').contains(e.target)){ document.getElementById('q-results').hidden = true; }
+  });
 
   route();
 })();
