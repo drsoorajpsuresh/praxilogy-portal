@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Praxilogy – Research, Training &amp; Consultancy</title>
+<meta name="claude:search" content="Website for Praxilogy, an independent research, training and consultancy practice in Kerala. Visitors choose Research, Training or Consultancy from a home-page hub, find a directory of free and open research tools with licence notes, browse a library of free and open resources, use a scripted FAQ assistant, and start a scoped enquiry. Calm editorial design in navy, teal and gold.">
+<meta name="description" content="Praxilogy: research design, statistical and qualitative analysis, training and institutional consultancy from Kerala, India. Scope-led and ethics-first, with a directory of free research tools and a library of open resources.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Praxilogy","description":"Independent research design, statistical and qualitative analysis, training and institutional consultancy.","address":{"@type":"PostalAddress","postOfficeBoxNumber":"PB No. 1","addressRegion":"Kerala","postalCode":"682304","addressCountry":"IN"},"areaServed":["Kerala","India"],"knowsAbout":["Research methodology","Statistical analysis","Qualitative analysis","Monitoring and evaluation","Workplace welfare research"]}
+</script>
+<style>
+:root{--navy:#14324a;--ink:#1d2730;--muted:#55606a;--teal:#1f6f78;--gold:#8a6414;--gold-bg:#b8862b;--soft:#f4f6f8;--line:#d9e0e6;--bg:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:16px}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid var(--gold-bg);outline-offset:2px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:8px 12px;z-index:99}
+.skip:focus{left:8px;top:8px}
+header.site{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap;padding:10px 0}
+.brand{font-weight:800;color:#fff;text-decoration:none;font-size:1.05rem}
+.brand small{display:block;font-weight:500;color:#c8d6e0;font-size:.78rem;letter-spacing:.04em}
+nav.main ul{list-style:none;margin:0;padding:0;display:flex;gap:2px;flex-wrap:wrap}
+nav.main a{color:#e6edf3;text-decoration:none;padding:8px 10px;border-radius:6px;font-size:.93rem}
+nav.main a:hover,nav.main a[aria-current="page"]{background:rgba(255,255,255,.12);color:#fff}
+.btn{display:inline-block;background:var(--gold-bg);color:#1a1a1a!important;text-decoration:none;padding:11px 18px;border-radius:8px;border:0;cursor:pointer;font:inherit;font-weight:700;font-size:.95rem}
+.btn.alt{background:transparent;color:#fff!important;border:2px solid #fff}
+.btn.navy{background:var(--navy);color:#fff!important}
+.draft{background:#fff4d6;color:#5a4300;border-bottom:1px solid #f0d78a;font-size:.88rem;padding:8px 0;text-align:center}
+section.view{padding:60px 0}
+section.view[hidden]{display:none}
+.hero{background:var(--navy);color:#fff;padding:72px 0 64px}
+.hero .kicker{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#c9d7e2;margin:0 0 14px}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.12;margin:0 0 14px;max-width:860px;font-weight:800}
+.hero p.lead{font-size:1.12rem;max-width:720px;color:#e3ebf2;margin:0 0 28px}
+.hub{display:grid;gap:32px;grid-template-columns:minmax(260px,420px) 1fr;align-items:center}
+.hub svg{width:100%;height:auto;max-width:420px}
+.hub svg a{cursor:pointer}
+.hub svg a:focus{outline:none}
+.hub svg a:focus path{stroke:var(--gold-bg);stroke-width:5}
+.hub text{font-family:Inter,system-ui,sans-serif;font-weight:700;fill:#fff;font-size:17px}
+.hub .sub{font-size:12px;font-weight:500;fill:#e3ebf2}
+.eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin:0 0 8px}
+h2{color:var(--navy);font-size:clamp(1.5rem,3vw,2.05rem);margin:0 0 12px;line-height:1.22;font-weight:800}
+h3{color:var(--navy);font-size:1.12rem;margin:0 0 8px}
+p{margin:0 0 14px}
+.muted{color:var(--muted)}
+.lede{font-size:1.05rem;color:#34404a;max-width:760px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px}
+.card.soft{background:var(--soft);border-color:var(--soft)}
+.card .k{font-size:.76rem;color:var(--teal);font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+.card .meta{font-size:.92rem;color:var(--muted);margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+a.seg{text-decoration:none;color:inherit;display:block}
+a.seg:hover .card{border-color:var(--teal)}
+ul.check{padding-left:18px;margin:0 0 10px}
+ul.check li{margin-bottom:6px}
+.note{border-left:4px solid var(--gold-bg);background:#fbf7ee;padding:16px 18px;border-radius:6px;margin:20px 0}
+.placeholder{background:#eef4f5;border:1px dashed var(--teal);border-radius:8px;padding:14px;color:#274b52;font-size:.95rem}
+.steps{counter-reset:s}
+.steps .card{position:relative;padding-left:60px}
+.steps .card:before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:20px;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:10px 0 18px}
+th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);color:var(--navy)}
+.tablewrap{overflow-x:auto}
+.tier{display:inline-block;font-size:.75rem;font-weight:700;border-radius:999px;padding:2px 10px;margin-bottom:8px;background:#e7f1f2;color:#1f5a61}
+.tier.b{background:#f4efe2;color:#6b4e0c}
+.tier.c{background:#eceff3;color:#3d4a57}
+.notice{font-size:.85rem;color:var(--muted);border-top:1px dashed var(--line);margin-top:10px;padding-top:8px}
+form .row{margin-bottom:14px}
+label{display:block;font-weight:600;margin-bottom:5px;color:var(--navy);font-size:.95rem}
+input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;font:inherit;padding:10px 12px;border:1px solid #aab6c0;border-radius:8px;background:#fff;color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+.check-row{display:flex;gap:10px;align-items:flex-start}
+.check-row input{width:auto;margin-top:6px}
+.radios{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.radios label{font-weight:500;border:1px solid var(--line);border-radius:8px;padding:12px;margin:0;cursor:pointer;background:#fff;color:var(--ink)}
+.radios input{margin-right:8px}
+button.primary{background:var(--navy);color:#fff;border:0;border-radius:8px;padding:12px 18px;font:inherit;font-weight:700;cursor:pointer}
+button.primary:hover{background:var(--teal)}
+button.secondary{background:#fff;color:var(--navy);border:2px solid var(--navy);border-radius:8px;padding:10px 16px;font:inherit;font-weight:700;cursor:pointer}
+.out{white-space:pre-wrap;background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:14px;font-size:.9rem;margin-top:14px}
+.err{color:#9a2a1b;font-size:.9rem;margin-top:6px;display:none}
+.sla{font-size:.92rem;color:var(--muted)}
+.src{font-size:.92rem}
+footer.site{background:#0f2636;color:#c9d6df;padding:44px 0 28px;margin-top:40px;font-size:.92rem}
+footer.site a{color:#e7eef4}
+footer.site .cols{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:6px}
+.legal-note{font-size:.85rem;color:#9fb1bf;margin-top:24px;border-top:1px solid #23415a;padding-top:16px}
+/* Assistant */
+#bot-launch{position:fixed;right:18px;bottom:18px;z-index:30;background:var(--navy);color:#fff;border:0;border-radius:999px;padding:12px 18px;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+#bot{position:fixed;right:18px;bottom:72px;width:min(380px,calc(100vw - 36px));max-height:70vh;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.25);z-index:31}
+#bot[hidden]{display:none}
+#bot header{background:var(--navy);color:#fff;padding:12px 14px;border-radius:12px 12px 0 0;display:flex;justify-content:space-between;align-items:center}
+#bot header button{background:transparent;color:#fff;border:1px solid #fff;border-radius:6px;padding:4px 10px;cursor:pointer;font:inherit}
+#bot-log{padding:12px 14px;overflow-y:auto;flex:1;font-size:.94rem}
+#bot-log p{margin:0 0 10px}
+.bubble-u{text-align:right;color:var(--navy);font-weight:600}
+.bubble-b{background:var(--soft);border-radius:10px;padding:10px 12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 10px}
+.chips button{background:#fff;border:1px solid var(--navy);color:var(--navy);border-radius:999px;padding:5px 10px;font:inherit;font-size:.85rem;cursor:pointer}
+#bot-form{display:flex;gap:6px;padding:10px;border-top:1px solid var(--line)}
+#bot-form input{flex:1;font:inherit;padding:8px 10px;border:1px solid #aab6c0;border-radius:8px}
+#bot-form button{background:var(--navy);color:#fff;border:0;border-radius:8px;padding:8px 12px;font:inherit;font-weight:700;cursor:pointer}
+.bot-disc{font-size:.78rem;color:var(--muted);padding:0 12px 10px}
+@media (max-width:760px){
+  .hub{grid-template-columns:1fr}
+  .hero{padding:48px 0}
+  section.view{padding:44px 0}
+  table.cmp thead{display:none}
+  table.cmp,table.cmp tbody,table.cmp tr,table.cmp td{display:block;width:100%}
+  table.cmp tr{border:1px solid var(--line);border-radius:8px;margin-bottom:12px;padding:8px}
+  table.cmp td{border:0;padding:6px 4px}
+  table.cmp td:before{content:attr(data-label);display:block;font-weight:700;color:var(--navy);font-size:.85rem}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#home">Praxilogy<small>RESEARCH · TRAINING · CONSULTANCY</small></a>
+    <nav class="main" aria-label="Main">
+      <ul>
+        <li><a href="#home" data-nav="home">Home</a></li>
+        <li><a href="#research" data-nav="research">Research</a></li>
+        <li><a href="#training" data-nav="training">Training</a></li>
+        <li><a href="#consultancy" data-nav="consultancy">Consultancy</a></li>
+        <li><a href="#tools" data-nav="tools">Tools</a></li>
+        <li><a href="#library" data-nav="library">Library</a></li>
+        <li><a href="#about" data-nav="about">About</a></li>
+        <li><a href="#pricing" data-nav="pricing">Pricing</a></li>
+        <li><a href="#contact" data-nav="contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="#book">Start an enquiry</a>
+  </div>
+</header>
+<div class="draft">Draft website. Not for public launch until the name (registry and trademark checks), domain, email, postal locality, legal details and policies are confirmed by a qualified professional.</div>
+
+<main id="main">
+
+<!-- HOME -->
+<section class="view" data-view="home">
+  <div class="hero">
+    <div class="wrap hub">
+      <div>
+        <p class="kicker">Independent research, training and consultancy · Kerala, India</p>
+        <h1>Research. Training. Consultancy.</h1>
+        <p class="lede" style="color:#e3ebf2">Choose an area to see its services, courses or consultancy routes, the tools that fit them, and how work is scoped in writing before it begins.</p>
+        <p><a class="btn" href="#tools">Browse the tools</a> &nbsp; <a class="btn alt" href="#book">Start an enquiry</a></p>
+      </div>
+      <div>
+        <svg viewBox="0 0 460 400" role="img" aria-hidden="true" focusable="false">
+          <title id="hub-title">Three main areas</title>
+          <desc id="hub-desc">Select Research, Training or Consultancy to open that area.</desc>
+          <polygon points="230,50 70,300 390,300" fill="rgba(255,255,255,.06)" stroke="#8fc7cc" stroke-width="3" stroke-linejoin="round"/>
+          <text x="230" y="222" text-anchor="middle" style="font-size:14px;letter-spacing:.12em;fill:#c9d7e2">PRAXILOGY</text>
+          <a href="#research" aria-label="Research: open research services">
+            <circle cx="230" cy="50" r="30" fill="#1f6f78" stroke="#fff" stroke-width="2"/>
+            <text x="230" y="57" text-anchor="middle" style="font-size:20px">1</text>
+            <text x="276" y="46" style="font-size:18px">Research</text>
+            <text class="sub" x="276" y="64">design · analysis · tools</text>
+          </a>
+          <a href="#training" aria-label="Training: open courses">
+            <circle cx="70" cy="300" r="30" fill="#b8862b" stroke="#fff" stroke-width="2"/>
+            <text x="70" y="307" text-anchor="middle" style="font-size:20px;fill:#1a1a1a">2</text>
+            <text x="70" y="352" text-anchor="middle" style="font-size:18px">Training</text>
+            <text class="sub" x="70" y="370" text-anchor="middle">courses · workshops</text>
+          </a>
+          <a href="#consultancy" aria-label="Consultancy: open consultancy routes">
+            <circle cx="390" cy="300" r="30" fill="#14324a" stroke="#fff" stroke-width="2"/>
+            <text x="390" y="307" text-anchor="middle" style="font-size:20px">3</text>
+            <text x="390" y="352" text-anchor="middle" style="font-size:18px">Consultancy</text>
+            <text class="sub" x="390" y="370" text-anchor="middle">institutions · policy</text>
+          </a>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap" style="margin-top:44px">
+    <p class="eyebrow">Go directly to an area</p>
+    <div class="grid">
+      <a class="seg" href="#research"><div class="card"><div class="k">Area 1</div><h3>Research</h3><p>Research design, instrument advice, quantitative and qualitative analysis, and ethical thesis advisory.</p><span style="color:var(--teal);font-weight:700">Open research →</span></div></a>
+      <a class="seg" href="#training"><div class="card"><div class="k">Area 2</div><h3>Training</h3><p>Research methodology courses, SPSS and advanced statistical analysis, faculty development and writing guidance.</p><span style="color:var(--teal);font-weight:700">Open training →</span></div></a>
+      <a class="seg" href="#consultancy"><div class="card"><div class="k">Area 3</div><h3>Consultancy</h3><p>Institutional, development, policy, market and feasibility consultancy, each accepted against a written scope.</p><span style="color:var(--teal);font-weight:700">Open consultancy →</span></div></a>
+    </div>
+  </div>
+
+  <div class="wrap" style="margin-top:56px">
+    <p class="eyebrow">Who we work with</p>
+    <h2>Routes for individuals and institutions</h2>
+    <div class="grid" style="margin-top:20px">
+      <div class="card"><div class="k">Individual</div><h3>Scholars and students</h3><p>Research design, sampling, instruments and analysis clinics within academic rules.</p></div>
+      <div class="card"><div class="k">Individual</div><h3>Employers and professionals</h3><p>Training programmes and workplace welfare studies, with fixed-fee courses and scoped assessments.</p></div>
+      <div class="card"><div class="k">Institutional</div><h3>Universities and academic bodies</h3><p>Faculty development, research methodology workshops and research consultancy.</p><a href="#book" data-go="book-institutional">Request an institutional proposal →</a></div>
+      <div class="card"><div class="k">Institutional</div><h3>NGOs, government and CSR</h3><p>Baseline studies, needs assessments, programme evaluation and social impact assessment.</p><a href="#book" data-go="book-institutional">Request an institutional proposal →</a></div>
+    </div>
+  </div>
+
+  <div class="wrap" style="margin-top:60px">
+    <p class="eyebrow">One team, many disciplines</p>
+    <h2>From biology to theology, matched to your question</h2>
+    <p class="lede">We take research, training and consultancy work across most academic and professional fields. Each brief is matched to a specialist in that subject, and we decline work outside our competence rather than stretch it.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px">
+      <span class="tier">Biology</span><span class="tier">Chemistry</span><span class="tier">Physics</span><span class="tier">Mathematics</span><span class="tier">Engineering</span><span class="tier">Medicine and public health</span><span class="tier">Psychology</span><span class="tier">Sociology</span><span class="tier">Social work</span><span class="tier">Economics</span><span class="tier">Management</span><span class="tier">Education</span><span class="tier">Law and policy</span><span class="tier">Geography and environment</span><span class="tier">History</span><span class="tier">Linguistics and literature</span><span class="tier">Philosophy</span><span class="tier">Theology and religious studies</span><span class="tier">Agriculture</span><span class="tier">Computing and data science</span>
+    </div>
+    <div class="grid">
+      <div class="card"><h3>Named specialist for each brief</h3><p>Before a proposal is issued, we confirm the subject expert who will carry the work and state their role in writing.</p></div>
+      <div class="card"><h3>Honest about limits</h3><p>Where a topic falls outside our competence, we say so and point you to a suitable route rather than accept the work.</p></div>
+      <div class="card"><h3>Tools for every field</h3><p>The Tools directory lists free and open tools grouped by discipline, each with its licence notes.</p><p class="src"><a href="#tools">Browse the directory →</a></p></div>
+    </div>
+  </div>
+
+  <div class="wrap" style="margin-top:60px">
+    <p class="eyebrow">How it works</p>
+    <h2>Four steps, with a scope and ethics gate before any proposal</h2>
+    <div class="grid steps" style="margin-top:20px">
+      <div class="card"><h3>Enquiry</h3><p>You describe the requirement, timeline and data sensitivity. We confirm whether the work is within our competence and free of conflicts of interest.</p></div>
+      <div class="card"><h3>Proposal</h3><p>A written scope, deliverables and fee. Work we decline or restrict is stated here, with the reason.</p></div>
+      <div class="card"><h3>Delivery</h3><p>Work shared at agreed milestones, with ethics and method checks before analysis begins.</p></div>
+      <div class="card"><h3>Handover</h3><p>Final outputs and documentation, with deliverable acceptance and a stated cap on revision rounds.</p></div>
+    </div>
+    <div class="note"><strong>Our boundaries.</strong> We do not ghostwrite assessed work, fabricate or alter data, or guarantee approval, publication or funding. Read the <a href="#legal" data-go="legal-ethics">ethics and non-ghostwriting statement</a>.</div>
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section class="view" data-view="research" hidden>
+  <div class="wrap">
+    <p class="eyebrow">Area 1 · Research</p>
+    <h2>Research services, and the research tools that go with them</h2>
+    <p class="lede">Each service states what you receive and what is outside scope. Free tools that fit each stage are listed beside it, with their licence notes.</p>
+    <div class="grid" style="margin-top:24px">
+      <div class="card"><div class="k">Design</div><h3>Research design and instrument advisory</h3><p>Research questions, design choice, sampling and sample-size justification, instrument validation planning.</p><p class="meta"><strong>You receive:</strong> methodology framework, sampling justification, instrument recommendations.<br><strong>Outside scope:</strong> data collection, ethics submissions on your behalf.</p><p class="src"><a href="#tools" data-go="tools-design">Design and sampling tools →</a></p></div>
+      <div class="card"><div class="k">Analysis</div><h3>Quantitative and qualitative analysis clinics</h3><p>Data screening, descriptive and inferential statistics, regression, mediation, moderation, EFA, CFA and SEM, and qualitative coding.</p><p class="meta"><strong>You receive:</strong> analysis outputs, tables, figures, documented procedures, interpretation notes.<br><strong>Outside scope:</strong> changing data to fit a hypothesis.</p><p class="src"><a href="#tools" data-go="tools-analysis">Analysis tools →</a></p></div>
+      <div class="card"><div class="k">Academic</div><h3>Ethical thesis and dissertation advisory</h3><p>Proposal and methodology consultation, design guidance, analysis guidance and presentation feedback.</p><p class="meta"><strong>You receive:</strong> consultation records, methodological recommendations, review feedback.</p><p class="src"><strong>Scope boundary:</strong> advisory only. We do not write assessed text, fabricate or alter data, or claim authorship. <a href="#legal" data-go="legal-ethics">Full statement</a>.</p></div>
+    </div>
+    <div class="note"><strong>Library.</strong> Free and open research resources are in the <a href="#library">Library</a>.</div>
+  </div>
+</section>
+
+<!-- TRAINING -->
+<section class="view" data-view="training" hidden>
+  <div class="wrap">
+    <p class="eyebrow">Area 2 · Training</p>
+    <h2>Courses, workshops and the tools they use</h2>
+    <p class="lede">Short, practical courses for students, research scholars, faculty and practitioners. Fees, dates and certificate status are published per batch.</p>
+    <div class="tablewrap"><table class="cmp" style="margin-top:20px">
+      <thead><tr><th>Course</th><th>Focus</th><th>Level</th><th>Software</th><th>Assessment</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Course">Research Methodology for Social Science Researchers</td><td data-label="Focus">Research design, sampling, instruments, mixed methods, ethics</td><td data-label="Level">Beginner to intermediate</td><td data-label="Software">None required</td><td data-label="Assessment">Design exercise</td></tr>
+        <tr><td data-label="Course">Applied Statistical Analysis Using SPSS</td><td data-label="Focus">Data preparation, descriptive statistics, hypothesis testing, reliability, regression</td><td data-label="Level">Beginner to intermediate</td><td data-label="Software">SPSS (free alternatives: jamovi, JASP)</td><td data-label="Assessment">Practical exercises</td></tr>
+        <tr><td data-label="Course">Advanced Statistical Analysis: EFA, CFA, Regression and SEM</td><td data-label="Focus">Factor analysis, structural models, mediation and moderation, APA 7 reporting</td><td data-label="Level">Intermediate to advanced</td><td data-label="Software">SPSS, AMOS or R</td><td data-label="Assessment">Model build and critique</td></tr>
+      </tbody>
+    </table></div>
+    <div class="grid" style="margin-top:24px">
+      <div class="card"><h3>Every course page states</h3><ul class="check"><li>Learning outcomes</li><li>Prerequisites and software</li><li>Module-wise syllabus with hours</li><li>Certificate: issuing body and exact status</li><li>Fee and batch dates</li></ul></div>
+      <div class="card"><h3>Certificates</h3><p>Certificates describe what was completed. They do not imply university accreditation or statutory recognition unless that is actually held.</p></div>
+      <div class="card"><h3>Writing and publication guidance</h3><p>Guidance on academic writing, manuscript preparation and publication processes: methodological feedback, language editing and publication guidance. We do not draft assessed or submitted text for you.</p></div>
+    </div>
+    <p class="src" style="margin-top:20px"><a href="#tools" data-go="tools-training">Free teaching tools →</a> &nbsp;·&nbsp; <a href="#book" data-go="book-training">Register interest in a batch</a></p>
+  </div>
+</section>
+
+<!-- CONSULTANCY -->
+<section class="view" data-view="consultancy" hidden>
+  <div class="wrap">
+    <p class="eyebrow">Area 3 · Consultancy</p>
+    <h2>Institutional and organisational consultancy</h2>
+    <p class="lede">Consultancy work is scoped in writing. Expertise, capacity and conflict-of-interest checks are completed before a proposal is issued.</p>
+    <div class="grid" style="margin-top:24px">
+      <div class="card"><div class="k">Technical</div><h3>Research and technical consultancy</h3><p>Methodological review of programmes, technical reports and evidence reviews for organisations.</p><p class="meta"><strong>You receive:</strong> written review, recommendations and technical report.</p></div>
+      <div class="card"><div class="k">Institutional</div><h3>Institutional and organisational consultancy</h3><p>Diagnostic studies, organisational needs assessments and monitoring frameworks.</p><p class="meta"><strong>You receive:</strong> diagnostic report and framework, agreed in writing.</p></div>
+      <div class="card"><div class="k">Development</div><h3>Development and social impact</h3><p>Baseline and endline studies, social impact assessment and stakeholder consultation.</p><p class="meta"><strong>You receive:</strong> inception report, instruments and impact report.</p></div>
+      <div class="card"><div class="k">Policy</div><h3>Policy and governance research</h3><p>Policy analysis, governance review and evidence briefs.</p><p class="meta"><strong>Accepted subject to:</strong> suitable subject and methods expertise, capacity, conflict-of-interest and recusal rules, and written scope.</p></div>
+      <div class="card"><div class="k">Market</div><h3>Market and business research</h3><p>Sector studies, demand assessment and customer research.</p><p class="meta"><strong>Accepted subject to:</strong> sector expertise, capacity and written scope.</p></div>
+      <div class="card"><div class="k">Feasibility</div><h3>Project feasibility and DPRs</h3><p>Feasibility studies and detailed project reports.</p><p class="meta"><strong>Accepted subject to:</strong> defined feasibility, technical and financial scope, and written scope.</p></div>
+    </div>
+    <div class="card soft" style="margin-top:20px">
+      <div class="k">Workplace</div>
+      <h3>Workplace and labour welfare research</h3>
+      <p>Employee welfare assessments, welfare policy review, employee satisfaction studies, training needs assessments and labour welfare awareness programmes.</p>
+    </div>
+    <p class="src" style="margin-top:20px"><a href="#tools" data-go="tools-consultancy">Survey and field-data tools →</a></p>
+    <div class="note"><strong>Institutional enquiries</strong> (universities, NGOs, government, corporates) use a separate route: <a href="#book" data-go="book-institutional">request an institutional proposal</a>.</div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section class="view" data-view="tools" hidden>
+  <div class="wrap">
+    <p class="eyebrow">Tools</p>
+    <h2>Directory of free and open research tools</h2>
+    <p class="lede" style="margin-bottom:8px">The directory is built in verified batches. Entries are added only after each one has been checked against its official page and its licence terms. Entries shown below have not yet been completed through that check, so treat the licence notes as pending.</p>
+    <p class="lede">Each tool is listed with its official link and a tier that says what this site may do with it. Listing a tool does not imply endorsement by its owner. Licence and copyright terms belong to each owner; check the official page before use.</p>
+
+    <div class="card soft" style="margin-top:20px">
+      <h3>How tools are grouped</h3>
+      <ul class="check">
+        <li><span class="tier">Tier A</span> Public-domain or written-permission instruments. Online administration and scoring can be offered here, once each instrument has passed a rights audit. None is live yet.</li>
+        <li><span class="tier b">Tier B</span> Free-to-use instruments with conditions. Listed with the official link and licence conditions. Scoring is explained only where the licence expressly permits it, and interpretation is shown only with validated cutoffs, the intended population and crisis routing on the same page.</li>
+        <li><span class="tier c">Tier C</span> Everything else. Directory entry with the publisher link only. No questions, response options or scoring keys are shown.</li>
+      </ul>
+    </div>
+
+    <h3 id="tools-design" style="margin-top:32px">Design and sampling</h3>
+    <div class="grid">
+      <div class="card"><span class="tier">Tier A/B</span><h3>G*Power</h3><p>Free power analysis and sample-size calculation program.</p><p class="src"><a href="https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower" target="_blank" rel="noopener">G*Power official page</a></p><p class="notice">Licence: check the official page before use.</p></div>
+    </div>
+
+    <h3 id="tools-analysis" style="margin-top:32px">Statistics and analysis</h3>
+    <div class="grid">
+      <div class="card"><span class="tier">Tier A/B</span><h3>jamovi</h3><p>Statistical software with a point-and-click interface and R-based analysis.</p><p class="src"><a href="https://www.jamovi.org" target="_blank" rel="noopener">jamovi.org</a></p><p class="notice">Licence: check the official page before use.</p></div>
+      <div class="card"><span class="tier">Tier A/B</span><h3>JASP</h3><p>Free statistical software for frequentist and Bayesian analysis.</p><p class="src"><a href="https://jasp-stats.org" target="_blank" rel="noopener">jasp-stats.org</a></p><p class="notice">Licence: check the official page before use.</p></div>
+      <div class="card"><span class="tier">Tier A/B</span><h3>R</h3><p>Open-source language and environment for statistical computing.</p><p class="src"><a href="https://www.r-project.org" target="_blank" rel="noopener">r-project.org</a></p><p class="notice">Licence: check the official page before use.</p></div>
+      <div class="card"><span class="tier">Tier A/B</span><h3>GNU PSPP</h3><p>Free statistical analysis program with a similar purpose to SPSS.</p><p class="src"><a href="https://www.gnu.org/software/pspp/" target="_blank" rel="noopener">gnu.org/software/pspp</a></p><p class="notice">Licence: check the official page before use.</p></div>
+    </div>
+
+    <h3 id="tools-training" style="margin-top:32px">Teaching and learning</h3>
+    <p class="src muted">Software listed above under statistics is also used in training. Teaching materials are added after their licences are checked.</p>
+
+    <h3 id="tools-qualitative" style="margin-top:32px">Qualitative analysis</h3>
+    <div class="grid">
+      <div class="card"><span class="tier">Tier A/B</span><h3>Taguette</h3><p>Free, open-source tool for coding qualitative text.</p><p class="src"><a href="https://www.taguette.org" target="_blank" rel="noopener">taguette.org</a></p><p class="notice">Licence: check the official page before use.</p></div>
+    </div>
+
+    <h3 id="tools-consultancy" style="margin-top:32px">Surveys and field data</h3>
+    <div class="grid">
+      <div class="card"><span class="tier">Tier A/B</span><h3>LimeSurvey</h3><p>Open-source online survey platform.</p><p class="src"><a href="https://www.limesurvey.org" target="_blank" rel="noopener">limesurvey.org</a></p><p class="notice">Licence: check the official page before use.</p></div>
+      <div class="card"><span class="tier">Tier A/B</span><h3>KoboToolbox</h3><p>Free data collection tool for field surveys.</p><p class="src"><a href="https://www.kobotoolbox.org" target="_blank" rel="noopener">kobotoolbox.org</a></p><p class="notice">Licence: check the official page before use.</p></div>
+    </div>
+
+    <h3 id="tools-references" style="margin-top:32px">Reference management</h3>
+    <div class="grid">
+      <div class="card"><span class="tier">Tier A/B</span><h3>Zotero</h3><p>Free, open-source reference manager.</p><p class="src"><a href="https://www.zotero.org" target="_blank" rel="noopener">zotero.org</a></p><p class="notice">Licence: check the official page before use.</p></div>
+    </div>
+
+    <h3 id="tools-biology" style="margin-top:32px">Biology and life sciences</h3>
+    <div class="grid">
+      <div class="card"><span class="tier">Tier A/B</span><h3>Bioconductor</h3><p>Open-source R packages for genomics and computational biology.</p><p class="src"><a href="https://www.bioconductor.org" target="_blank" rel="noopener">bioconductor.org</a></p><p class="notice">Licence: check the official page before use.</p></div>
+      <div class="card"><span class="tier">Tier A/B</span><h3>Fiji (ImageJ)</h3><p>Open-source image analysis distribution for microscopy and biological images.</p><p class="src"><a href="https://fiji.sc" target="_blank" rel="noopener">fiji.sc</a></p><p class="notice">Licence: check the official page before use.</p></div>
+      <div class="card"><span class="tier">Tier A/B</span><h3>CellProfiler</h3><p>Open-source software for measuring cell images.</p><p class="src"><a href="https://cellprofiler.org" target="_blank" rel="noopener">cellprofiler.org</a></p><p class="notice">Licence: check the official page before use.</p></div>
+      <div class="card"><span class="tier">Tier A/B</span><h3>Galaxy</h3><p>Web platform for reproducible data analysis workflows.</p><p class="src"><a href="https://usegalaxy.org" target="_blank" rel="noopener">usegalaxy.org</a></p><p class="notice">Licence: check the official page before use.</p></div>
+      <div class="card"><span class="tier">Tier A/B</span><h3>NCBI BLAST</h3><p>Sequence similarity search against public databases.</p><p class="src"><a href="https://blast.ncbi.nlm.nih.gov" target="_blank" rel="noopener">blast.ncbi.nlm.nih.gov</a></p><p class="notice">Access terms: check the NCBI site before use.</p></div>
+    </div>
+
+    <h3 id="tools-chemistry" style="margin-top:32px">Chemistry and materials</h3>
+    <div class="grid">
+      <div class="card"><span class="tier">Tier A/B</span><h3>RDKit</h3><p>Open-source cheminformatics toolkit.</p><p class="src"><a href="https://www.rdkit.org" target="_blank" rel="noopener">rdkit.org</a></p><p class="notice">Licence: check the official page before use.</p></div>
+      <div class="card"><span class="tier">Tier A/B</span><h3>Avogadro</h3><p>Open-source molecular editor and visualiser.</p><p class="src"><a href="https://avogadro.cc" target="_blank" rel="noopener">avogadro.cc</a></p><p class="notice">Licence: check the official page before use.</p></div>
+      <div class="card"><span class="tier">Tier A/B</span><h3>PubChem</h3><p>Free database of chemical structures and properties.</p><p class="src"><a href="https://pubchem.ncbi.nlm.nih.gov" target="_blank" rel="noopener">pubchem.ncbi.nlm.nih.gov</a></p><p class="notice">Access terms: check the NCBI site before use.</p></div>
+    </div>
+
+    <h3 id="tools-maths" style="margin-top:32px">Mathematics, physics and engineering</h3>
+    <div class="grid">
+      <div class="card"><span class="tier">Tier A/B</span><h3>GNU Octave</h3><p>Open-source numerical computing, largely compatible with MATLAB syntax.</p><p class="src"><a href="https://octave.org" target="_blank" rel="noopener">octave.org</a></p><p class="notice">Licence: check the official page before use.</p></div>
+      <div class="card"><span class="tier">Tier A/B</span><h3>Scilab</h3><p>Open-source software for numerical computation and simulation.</p><p class="src"><a href="https://www.scilab.org" target="_blank" rel="noopener">scilab.org</a></p><p class="notice">Licence: check the official page before use.</p></div>
+      <div class="card"><span class="tier">Tier A/B</span><h3>SageMath</h3><p>Open-source mathematics software system.</p><p class="src"><a href="https://www.sagemath.org" target="_blank" rel="noopener">sagemath.org</a></p><p class="notice">Licence: check the official page before use.</p></div>
+    </div>
+
+    <h3 id="tools-economics" style="margin-top:32px">Economics and finance</h3>
+    <div class="grid">
+      <div class="card"><span class="tier">Tier A/B</span><h3>gretl</h3><p>Open-source econometrics package.</p><p class="src"><a href="http://gretl.sourceforge.net" target="_blank" rel="noopener">gretl.sourceforge.net</a></p><p class="notice">Licence: check the official page before use.</p></div>
+    </div>
+
+    <h3 id="tools-geography" style="margin-top:32px">Geography and environment</h3>
+    <div class="grid">
+      <div class="card"><span class="tier">Tier A/B</span><h3>QGIS</h3><p>Open-source geographic information system.</p><p class="src"><a href="https://qgis.org" target="_blank" rel="noopener">qgis.org</a></p><p class="notice">Licence: check the official page before use.</p></div>
+    </div>
+
+    <h3 id="tools-language" style="margin-top:32px">Language, text and humanities</h3>
+    <div class="grid">
+      <div class="card"><span class="tier">Tier A/B</span><h3>AntConc</h3><p>Free corpus analysis toolkit for concordancing and text analysis.</p><p class="src"><a href="https://www.laurenceanthony.net/software/antconc/" target="_blank" rel="noopener">laurenceanthony.net</a></p><p class="notice">Licence: check the official page before use.</p></div>
+      <div class="card"><span class="tier">Tier A/B</span><h3>Voyant Tools</h3><p>Web-based text reading and analysis environment.</p><p class="src"><a href="https://voyant-tools.org" target="_blank" rel="noopener">voyant-tools.org</a></p><p class="notice">Licence: check the official page before use.</p></div>
+      <div class="card"><span class="tier">Tier A/B</span><h3>Perseus Digital Library</h3><p>Open collection of primary-source texts in the classics and related fields.</p><p class="src"><a href="https://www.perseus.tufts.edu" target="_blank" rel="noopener">perseus.tufts.edu</a></p><p class="notice">Access and reuse terms: check the official site before use.</p></div>
+      <div class="card"><span class="tier">Tier A/B</span><h3>Sefaria</h3><p>Open library of Jewish texts with translations and commentary.</p><p class="src"><a href="https://www.sefaria.org" target="_blank" rel="noopener">sefaria.org</a></p><p class="notice">Access and reuse terms: check the official site before use.</p></div>
+    </div>
+
+    <h3 id="tools-preregistration" style="margin-top:32px">Preregistration and project management</h3>
+    <div class="grid">
+      <div class="card"><span class="tier">Tier A/B</span><h3>Open Science Framework</h3><p>Free platform for preregistration, project files and sharing across disciplines.</p><p class="src"><a href="https://osf.io" target="_blank" rel="noopener">osf.io</a></p><p class="notice">Licence: check the official page before use.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- LIBRARY -->
+<section class="view" data-view="library" hidden>
+  <div class="wrap">
+    <p class="eyebrow">Library</p>
+    <h2>Free and open resources</h2>
+    <p class="lede">Each entry links to the publisher or the official source. We store titles, identifiers and links only; we do not copy text. External links do not imply endorsement by the cited bodies.</p>
+
+    <h3 style="margin-top:28px">Free and open resources</h3>
+    <div class="grid">
+      <div class="card"><h3>DOAJ</h3><p>Directory of open-access journals.</p><p class="src"><a href="https://doaj.org" target="_blank" rel="noopener">doaj.org</a></p></div>
+      <div class="card"><h3>PubMed Central</h3><p>Free full-text archive of biomedical and life-science literature from the US National Library of Medicine.</p><p class="src"><a href="https://www.ncbi.nlm.nih.gov/pmc/" target="_blank" rel="noopener">ncbi.nlm.nih.gov/pmc</a></p></div>
+      <div class="card"><h3>Shodhganga</h3><p>Indian theses and dissertations repository, operated by INFLIBNET.</p><p class="src"><a href="https://shodhganga.inflibnet.ac.in" target="_blank" rel="noopener">shodhganga.inflibnet.ac.in</a></p></div>
+      <div class="card"><h3>SWAYAM</h3><p>Government of India online courses platform.</p><p class="src"><a href="https://swayam.gov.in" target="_blank" rel="noopener">swayam.gov.in</a></p></div>
+      <div class="card"><h3>NPTEL</h3><p>Free online courses and lectures from Indian institutes.</p><p class="src"><a href="https://nptel.ac.in" target="_blank" rel="noopener">nptel.ac.in</a></p></div>
+      <div class="card"><h3>arXiv</h3><p>Open-access preprint archive.</p><p class="src"><a href="https://arxiv.org" target="_blank" rel="noopener">arxiv.org</a></p></div>
+      <div class="card"><h3>Directory of Open Access Books</h3><p>Open-access academic books across disciplines.</p><p class="src"><a href="https://www.doabooks.org" target="_blank" rel="noopener">doabooks.org</a></p></div>
+      <div class="card"><h3>Open Library</h3><p>Free catalogue and lending of books from the Internet Archive.</p><p class="src"><a href="https://openlibrary.org" target="_blank" rel="noopener">openlibrary.org</a></p></div>
+    </div>
+    <p class="src muted" style="margin-top:12px">Access terms vary by resource and are shown on each official site.</p>
+
+    <h3 style="margin-top:28px">Reporting guidelines</h3>
+    <div class="grid">
+      <div class="card"><div class="k">Systematic reviews</div><h3>PRISMA 2020 statement</h3><p class="src">Page MJ et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. <em>BMJ</em> 2021;372:n71.</p><p class="src"><a href="https://doi.org/10.1136/bmj.n71">doi:10.1136/bmj.n71</a></p></div>
+      <div class="card"><div class="k">Randomised trials</div><h3>CONSORT 2010 statement</h3><p class="src">Schulz KF, Altman DG, Moher D. CONSORT 2010 Statement: updated guidelines for reporting parallel group randomised trials. <em>BMJ</em> 2010;340:c332.</p><p class="src"><a href="https://doi.org/10.1136/bmj.c332">doi:10.1136/bmj.c332</a></p></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="view" data-view="about" hidden>
+  <div class="wrap">
+    <p class="eyebrow">About the practice</p>
+    <h2>How we work</h2>
+    <p class="lede">We design around the client's question rather than a fixed package. Every method we use, and every limit on what we will do, is stated in writing.</p>
+    <div class="grid" style="margin-top:24px">
+      <div class="card"><h3>Mission</h3><p>Turn research questions into reliable evidence, professional knowledge into practical capability, and organisational challenges into informed decisions.</p></div>
+      <div class="card"><h3>Principles</h3><ul class="check"><li>Client needs first, not discipline first</li><li>Transparent scope and assumptions</li><li>Reproducible analysis where agreed</li><li>Advisory roles kept distinct from authorship</li></ul></div>
+      <div class="card"><h3>Ethics</h3><ul class="check"><li>No fabricated or altered data</li><li>Informed consent and confidentiality respected</li><li>Institutional ethics approval obtained by the principal investigator</li></ul></div>
+    </div>
+    <h2 style="margin-top:48px">Methods and tools</h2>
+    <div class="tablewrap"><table class="cmp">
+      <thead><tr><th>Area</th><th>Tools and methods</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Area">Quantitative</td><td data-label="Tools and methods">SPSS, AMOS, R, jamovi, JASP, SmartPLS, G*Power; EFA, CFA, regression, mediation and moderation, SEM</td></tr>
+        <tr><td data-label="Area">Qualitative</td><td data-label="Tools and methods">NVivo, ATLAS.ti, Taguette; thematic, content and framework analysis</td></tr>
+        <tr><td data-label="Area">Research practice</td><td data-label="Tools and methods">Mixed-methods design, sampling and sample size, instrument and scale development, pilot testing</td></tr>
+      </tbody>
+    </table></div>
+    <div class="note" style="margin-top:28px"><strong>Leadership.</strong> Names, roles and credentials of the people doing the work will be published here once confirmed. Until then, each engagement's scope states who will carry it out.</div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="view" data-view="pricing" hidden>
+  <div class="wrap">
+    <p class="eyebrow">Pricing</p>
+    <h2>What drives the price</h2>
+    <p class="lede">Fixed fees apply to standard items. Research and consultancy are quoted against a written scope, so you can see what each price covers. Using the free tools in the directory costs visitors nothing.</p>
+    <div class="tablewrap"><table class="cmp" style="margin-top:20px">
+      <thead><tr><th>Item</th><th>Pricing unit</th><th>Payment</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Item">Individual consultation</td><td data-label="Pricing unit">Session length: 30, 45 or 60 minutes. Excludes analysis or drafting.</td><td data-label="Payment">Fixed fee, paid before the session</td></tr>
+        <tr><td data-label="Item">Training seat</td><td data-label="Pricing unit">Per course and batch</td><td data-label="Payment">Published per batch</td></tr>
+        <tr><td data-label="Item">Analysis or SEM work</td><td data-label="Pricing unit">Dataset size, number of models, software, revision rounds</td><td data-label="Payment">Milestone billing against the scope</td></tr>
+        <tr><td data-label="Item">Institutional project</td><td data-label="Pricing unit">Sample size, sites, fieldwork, reporting and presentation requirements</td><td data-label="Payment">Formal proposal and milestone billing</td></tr>
+      </tbody>
+    </table></div>
+    <div class="note"><p><strong>Terms that apply to every quote:</strong> written change requests for scope changes; fees are never tied to p-values, publication acceptance or grant approval; taxes and travel are stated separately.</p><p class="muted">Rates are confirmed by the firm when a quote is issued.</p></div>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section class="view" data-view="book" hidden>
+  <div class="wrap">
+    <p class="eyebrow">Start an enquiry</p>
+    <h2>Tell us what you need</h2>
+    <p class="lede">Answer three quick questions and we'll show the right form. Please do not upload or paste raw identifiable data, unpublished thesis drafts or participant records here.</p>
+
+    <fieldset class="card" style="margin-top:20px">
+      <legend style="font-weight:700;color:var(--navy);margin-bottom:10px">1. What do you need?</legend>
+      <div class="radios">
+        <label><input type="radio" name="track" id="t-ind" value="Individual consultation" checked> Individual consultation or analysis</label>
+        <label><input type="radio" name="track" id="t-train" value="Training enquiry"> Training enquiry</label>
+        <label><input type="radio" name="track" id="t-inst" value="Institutional project"> Institutional project</label>
+      </div>
+    </fieldset>
+    <fieldset class="card" style="margin-top:16px">
+      <legend style="font-weight:700;color:var(--navy);margin-bottom:10px">2. When do you need it?</legend>
+      <div class="radios">
+        <label><input type="radio" name="urg" id="u-2w" value="Within two weeks" checked> Within two weeks</label>
+        <label><input type="radio" name="urg" id="u-2m" value="Within one to two months"> One to two months</label>
+        <label><input type="radio" name="urg" id="u-flex" value="Flexible"> Flexible</label>
+      </div>
+    </fieldset>
+    <fieldset class="card" style="margin-top:16px">
+      <legend style="font-weight:700;color:var(--navy);margin-bottom:10px">3. Does the work involve personal or participant data?</legend>
+      <div class="radios">
+        <label><input type="radio" name="sens" id="s-no" value="No personal or participant data" checked> No personal or participant data</label>
+        <label><input type="radio" name="sens" id="s-yes" value="Yes, personal or participant data"> Yes, personal or participant data</label>
+      </div>
+      <p class="sla" id="sens-note" style="margin-top:10px">If yes, we will arrange a secure channel before any data is shared.</p>
+    </fieldset>
+    <p class="sla" style="margin-top:16px">Response time: usually within two working days. This page does not store enquiries yet; use the copy button and send the summary through the channel we confirm.</p>
+
+    <form id="form-ind" class="card" style="margin-top:18px" novalidate>
+      <div class="row"><label for="i-name">Full name *</label><input type="text" id="i-name" name="name" autocomplete="name" required><div class="err" id="e-i-name">Please enter your name.</div></div>
+      <div class="row"><label for="i-email">Email *</label><input type="email" id="i-email" name="email" autocomplete="email" required><div class="err" id="e-i-email">Please enter a valid email.</div></div>
+      <div class="row"><label for="i-phone">Mobile number (optional)</label><input type="tel" id="i-phone" name="phone" autocomplete="tel"></div>
+      <div class="row"><label for="i-org">Institution or organisation (optional)</label><input type="text" id="i-org" name="org"></div>
+      <div class="row"><label for="i-cat">Service or course *</label>
+        <select id="i-cat" name="cat" required>
+          <option value="">Choose one</option>
+          <option>Research design</option><option>Statistical analysis</option><option>Thesis and dissertation advisory</option><option>Training course</option><option>Other academic consultation</option>
+        </select>
+        <div class="err" id="e-i-cat">Please choose a category.</div></div>
+      <div class="row"><label for="i-stage">Current stage</label>
+        <select id="i-stage" name="stage"><option>Idea</option><option>Data collected</option><option>Revision or resubmission</option></select></div>
+      <div class="row"><label for="i-mode">Preferred mode</label>
+        <select id="i-mode" name="mode"><option>Online</option><option>In person (by appointment)</option></select></div>
+      <div class="row"><label for="i-dur">Expected session length</label>
+        <select id="i-dur" name="dur"><option>30 minutes</option><option>45 minutes</option><option>60 minutes</option></select></div>
+      <div class="row"><label for="i-lang">Preferred language</label>
+        <select id="i-lang" name="lang"><option>English</option><option>Malayalam</option></select></div>
+      <div class="row"><label for="i-msg">Briefly describe your requirement *</label><textarea id="i-msg" name="msg" maxlength="1500" required></textarea><div class="err" id="e-i-msg">Please describe your requirement (under 1,500 characters).</div></div>
+      <div class="row check-row"><input type="checkbox" id="i-consent" name="consent" required><label for="i-consent" style="font-weight:500">I have read the privacy policy and consent to this enquiry being used to respond to me. I understand that no files are uploaded through this form.</label></div>
+      <div class="err" id="e-i-consent">Please tick the consent box.</div>
+      <button class="primary" type="submit">Review enquiry summary</button>
+    </form>
+
+    <form id="form-inst" class="card" style="margin-top:18px;display:none" novalidate>
+      <div class="row"><label for="n-org">Organisation name *</label><input type="text" id="n-org" name="org" required><div class="err" id="e-n-org">Please enter the organisation name.</div></div>
+      <div class="row"><label for="n-type">Organisation type</label>
+        <select id="n-type" name="type"><option>Government or PSU</option><option>University</option><option>NGO or foundation</option><option>Corporate</option><option>Other</option></select></div>
+      <div class="row"><label for="n-contact">Contact person and designation *</label><input type="text" id="n-contact" name="contact" required></div>
+      <div class="row"><label for="n-email">Official email *</label><input type="email" id="n-email" name="email" required><div class="err" id="e-n-email">Please enter a valid official email.</div></div>
+      <div class="row"><label for="n-title">Project title *</label><input type="text" id="n-title" name="title" required></div>
+      <div class="row"><label for="n-service">Service required</label><input type="text" id="n-service" name="service" placeholder="For example: baseline survey, programme evaluation, training"></div>
+      <div class="row"><label for="n-bg">Background, expected deliverables, and any terms of reference you already have</label><textarea id="n-bg" name="bg" maxlength="1500"></textarea></div>
+      <div class="row"><label for="n-dur">Expected duration</label><input type="text" id="n-dur" name="dur"></div>
+      <div class="row check-row"><input type="checkbox" id="n-consent" name="consent" required><label for="n-consent" style="font-weight:500">I have read the privacy policy and understand that a formal proposal and engagement agreement follow any scoping call.</label></div>
+      <div class="err" id="e-n-consent">Please tick the consent box.</div>
+      <button class="primary" type="submit">Review enquiry summary</button>
+    </form>
+
+    <div id="out-wrap" style="display:none">
+      <div class="out" id="out"></div>
+      <p style="margin-top:12px"><button class="secondary" type="button" id="copy-btn">Copy summary</button> <span id="copy-msg" class="muted" role="status" aria-live="polite"></span></p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="view" data-view="contact" hidden>
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2>Get in touch</h2>
+    <div class="grid">
+      <div class="card"><h3>Postal address</h3><p>PB No. 1<br><span class="placeholder" style="display:inline-block;margin:6px 0">[Post office and locality to be confirmed with India Post]</span><br>Kerala – 682304</p><p class="src muted">Fieldwork and in-person training on request.</p></div>
+      <div class="card"><h3>Enquiries</h3><p class="placeholder">Email and phone will be published once the firm's mailbox is set up.</p></div>
+      <div class="card"><h3>Response time</h3><p>Usually within two working days.</p></div>
+    </div>
+    <p style="margin-top:24px"><a class="btn navy" href="#book">Start an enquiry</a></p>
+  </div>
+</section>
+
+<!-- LEGAL -->
+<section class="view" data-view="legal" hidden>
+  <div class="wrap">
+    <p class="eyebrow">Legal and trust</p>
+    <h2>Policies</h2>
+    <p class="muted">Draft texts. A qualified legal professional must review them before use, particularly the data-processing terms for institutional projects.</p>
+    <div class="card" id="legal-privacy" style="margin-top:18px"><h3>Privacy policy</h3>
+      <ul class="check"><li>What we collect: details you type into the enquiry forms.</li><li>Why: to respond to your enquiry and arrange work.</li><li>Sharing: not sold or used for marketing; shared only with service providers needed for the engagement.</li><li>Retention and deletion: on request, subject to legal obligations.</li><li>Designed with the Digital Personal Data Protection Act, 2023 in mind.</li><li>Tool directory: the site does not store responses to any tool, because scoring is not yet live.</li></ul></div>
+    <div class="card" id="legal-terms" style="margin-top:18px"><h3>Terms of engagement</h3>
+      <ul class="check"><li>Work begins only after a written scope and agreed payment.</li><li>Clients own commissioned deliverables; the firm keeps its templates and syntax libraries.</li><li>Revision limits and change requests are set in the scope.</li><li>Cancellation and refund rules are stated in each quote.</li><li>Governing law and jurisdiction: Kerala courts.</li></ul></div>
+    <div class="card" id="legal-data" style="margin-top:18px"><h3>Research data confidentiality</h3>
+      <ul class="check"><li>Ownership of each dataset is set per project in the agreement.</li><li>Access: only named personnel on the project.</li><li>Transfer: secure channels agreed in writing; never public forms.</li><li>Anonymisation: direct identifiers removed; combinations of variables are checked for re-identification.</li><li>Storage and sub-processors: listed in the project agreement, including analysis software and cloud tools.</li><li>Retention and deletion: project-specific periods, with certified deletion at the end.</li></ul></div>
+    <div class="card" id="legal-ethics" style="margin-top:18px"><h3>Research ethics and non-ghostwriting</h3>
+      <ul class="check"><li>Advisory only: we do not write assessed text for you.</li><li>No fabricated data, altered findings, fabricated citations or plagiarism.</li><li>No ghostwriting intended to misrepresent authorship.</li><li>No guarantee of publication, thesis approval or funding.</li><li>Research consultancy does not replace institutional ethics approval; the principal investigator obtains it.</li><li>Not a clinical or psychiatric service.</li></ul></div>
+    <div class="card" id="legal-refund" style="margin-top:18px"><h3>Refunds and rescheduling</h3>
+      <p>Consultations may be rescheduled with reasonable notice. Analysis already delivered is not refunded because the client dislikes an interpretation. Milestone refunds follow the milestones in the agreed scope. Consumer rights are not affected.</p></div>
+    <div class="card" style="margin-top:18px"><h3>Disclaimer and tool notices</h3>
+      <p>Findings depend on data quality and design. Results are not guaranteed to support a hypothesis. Training certificates do not constitute university or statutory accreditation. Well-being measures are not diagnostic. The firm does not replace legal, medical, psychological or other regulated professional advice.</p>
+      <p>Tools in the directory are listed for information. Listing does not imply endorsement by the tool's owner, and copyright and licence terms belong to each owner.</p></div>
+    <div class="placeholder" style="margin-top:18px">Business details to add: legal name, registered address with post office and locality, GSTIN if applicable, grievance officer contact.</div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div><strong style="color:#fff">Praxilogy</strong><p>Research, training and consultancy. Name subject to registry and trademark checks.</p><p>PB No. 1, Kerala – 682304</p></div>
+      <div><strong style="color:#fff">Areas</strong><ul><li><a href="#research">Research</a></li><li><a href="#training">Training</a></li><li><a href="#consultancy">Consultancy</a></li></ul></div>
+      <div><strong style="color:#fff">Resources</strong><ul><li><a href="#tools">Tools</a></li><li><a href="#library">Library</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#about">About</a></li></ul></div>
+      <div><strong style="color:#fff">Legal</strong><ul><li><a href="#legal-privacy" data-go="legal-privacy">Privacy policy</a></li><li><a href="#legal-terms" data-go="legal-terms">Terms of engagement</a></li><li><a href="#legal-data" data-go="legal-data">Data confidentiality</a></li><li><a href="#legal-ethics" data-go="legal-ethics">Ethics and disclaimer</a></li><li><a href="#legal-refund" data-go="legal-refund">Refunds</a></li></ul></div>
+    </div>
+    <p class="legal-note">Accessibility target: WCAG 2.2 Level AA. A Malayalam edition is planned after the English launch.</p>
+  </div>
+</footer>
+
+<!-- Scripted assistant (rule-based FAQ, not an AI model) -->
+<button id="bot-launch" type="button" aria-controls="bot" aria-expanded="false">Questions? Ask our assistant</button>
+<div id="bot" role="dialog" aria-label="Website assistant" aria-modal="false" hidden>
+  <header>
+    <strong>Website assistant</strong>
+    <button type="button" id="bot-close">Close</button>
+  </header>
+  <div id="bot-log" aria-live="polite"></div>
+  <div class="bot-disc">Scripted answers from a fixed list. Not a person, not medical advice, and not always right. For anything you need confirmed, use the enquiry page.</div>
+  <form id="bot-form" autocomplete="off">
+    <label for="bot-input" style="position:absolute;left:-9999px">Ask a question</label>
+    <input id="bot-input" type="text" placeholder="Type a question" maxlength="200">
+    <button type="submit">Ask</button>
+  </form>
+</div>
+
+<script>
+(function(){
+  var views = ['home','research','training','consultancy','tools','library','about','pricing','book','contact','legal'];
+  var aliases = {'legal-privacy':'legal','legal-terms':'legal','legal-data':'legal','legal-ethics':'legal','legal-refund':'legal','book-institutional':'book','book-training':'book','wellbeing':'tools','services':'research','tools-design':'tools','tools-analysis':'tools','tools-training':'tools','tools-qualitative':'tools','tools-consultancy':'tools','tools-references':'tools','tools-biology':'tools','tools-chemistry':'tools','tools-maths':'tools','tools-economics':'tools','tools-geography':'tools','tools-language':'tools','tools-preregistration':'tools'};
+
+  function setTrack(which){
+    document.getElementById('form-inst').style.display = which === 'inst' ? '' : 'none';
+    document.getElementById('form-ind').style.display = which === 'inst' ? 'none' : '';
+    document.getElementById('out-wrap').style.display = 'none';
+  }
+  function show(name){
+    var key = aliases[name] ? aliases[name] : name;
+    if(views.indexOf(key) === -1){ key = 'home'; }
+    document.querySelectorAll('section.view').forEach(function(s){ s.hidden = s.getAttribute('data-view') !== key; });
+    document.querySelectorAll('nav.main a').forEach(function(a){
+      if(a.getAttribute('data-nav') === key){ a.setAttribute('aria-current','page'); } else { a.removeAttribute('aria-current'); }
+    });
+    if(name === 'book-institutional'){ document.getElementById('t-inst').checked = true; setTrack('inst'); }
+    if(name === 'book-training'){ document.getElementById('t-train').checked = true; setTrack('ind'); }
+    if(name.indexOf('legal-') === 0 || name.indexOf('tools-') === 0){
+      var target = document.getElementById(name); if(target){ target.scrollIntoView({block:'start'}); }
+    } else { window.scrollTo(0,0); }
+  }
+  function route(){ show((location.hash || '#home').slice(1)); }
+  window.addEventListener('hashchange', route);
+
+  ['t-ind','t-train','t-inst'].forEach(function(id){
+    document.getElementById(id).addEventListener('change', function(){ setTrack(id === 't-inst' ? 'inst' : 'ind'); });
+  });
+  document.querySelectorAll('input[name=sens]').forEach(function(r){
+    r.addEventListener('change', function(){
+      document.getElementById('sens-note').textContent = document.getElementById('s-yes').checked
+        ? 'We will arrange a secure channel before any personal or participant data is shared. Do not send data through this form.'
+        : 'If yes, we will arrange a secure channel before any data is shared.';
+    });
+  });
+
+  function val(id){ var el = document.getElementById(id); return el ? el.value.trim() : ''; }
+  function checked(name){ var el = document.querySelector('input[name=' + name + ']:checked'); return el ? el.value : ''; }
+  function fail(id, ok){ var e = document.getElementById('e-' + id); if(e){ e.style.display = ok ? 'none' : 'block'; } return ok; }
+  function routingLines(){ return 'Track: ' + checked('track') + '\nTiming: ' + checked('urg') + '\nData sensitivity: ' + checked('sens') + '\n'; }
+
+  document.getElementById('form-ind').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var ok = true;
+    ok = fail('i-name', val('i-name') !== '') && ok;
+    ok = fail('i-email', /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val('i-email'))) && ok;
+    ok = fail('i-cat', val('i-cat') !== '') && ok;
+    ok = fail('i-msg', val('i-msg') !== '' && val('i-msg').length <= 1500) && ok;
+    ok = fail('i-consent', document.getElementById('i-consent').checked) && ok;
+    if(!ok){ return; }
+    showOut('ENQUIRY\n' + routingLines() +
+      'Name: ' + val('i-name') + '\nEmail: ' + val('i-email') + '\nMobile: ' + val('i-phone') + '\nOrganisation: ' + val('i-org') +
+      '\nService or course: ' + val('i-cat') + '\nStage: ' + val('i-stage') + '\nMode: ' + val('i-mode') + '\nSession length: ' + val('i-dur') +
+      '\nLanguage: ' + val('i-lang') + '\nRequirement: ' + val('i-msg'));
+  });
+
+  document.getElementById('form-inst').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var ok = true;
+    ok = fail('n-org', val('n-org') !== '') && ok;
+    ok = fail('n-email', /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val('n-email'))) && ok;
+    ok = fail('n-consent', document.getElementById('n-consent').checked) && ok;
+    if(!ok){ return; }
+    showOut('INSTITUTIONAL PROJECT ENQUIRY\n' + routingLines() +
+      'Organisation: ' + val('n-org') + '\nType: ' + val('n-type') + '\nContact: ' + val('n-contact') +
+      '\nOfficial email: ' + val('n-email') + '\nProject title: ' + val('n-title') + '\nService: ' + val('n-service') +
+      '\nBackground and deliverables: ' + val('n-bg') + '\nDuration: ' + val('n-dur'));
+  });
+
+  function showOut(text){
+    document.getElementById('out').textContent = text;
+    document.getElementById('out-wrap').style.display = '';
+    document.getElementById('copy-msg').textContent = '';
+    document.getElementById('out-wrap').scrollIntoView({block:'center'});
+  }
+  document.getElementById('copy-btn').addEventListener('click', function(){
+    var text = document.getElementById('out').textContent;
+    var msg = document.getElementById('copy-msg');
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ msg.textContent = 'Copied.'; }, function(){ msg.textContent = 'Copy is blocked here. Select the text above and copy it.'; });
+    } else { msg.textContent = 'Copy is blocked here. Select the text above and copy it.'; }
+  });
+
+  /* ---------- Scripted assistant: fixed answers, no AI model ---------- */
+  var FAQ = [
+    {k:['service','offer','do you do','what do you'], q:'What services do you offer?', a:'Research design and instrument advice, quantitative and qualitative analysis clinics, ethical thesis advisory (advisory only), training courses, and institutional consultancy. See the Research, Training and Consultancy areas.', go:'#home'},
+    {k:['ghost','write my thesis','write my','thesis writing','write the thesis'], q:'Will you write my thesis?', a:'No. Thesis support is advisory only. We do not write assessed text, fabricate or alter data, or claim authorship. See the ethics statement.', go:'#legal'},
+    {k:['price','fee','cost','how much','rate'], q:'What does it cost?', a:'Fixed fees apply to training and single consultations. Projects are quoted against a written scope. Rates are confirmed when a quote is issued. The free tools in the directory cost nothing to visitors.', go:'#pricing'},
+    {k:['enquir','contact','book','start'], q:'How do I start an enquiry?', a:'Use Start an enquiry, answer the three short questions, review the summary and copy it. Enquiries are not stored by this page yet, so send the copied summary through the channel we confirm.', go:'#book'},
+    {k:['tool','scale','questionnaire','test'], q:'Can I take a test here?', a:'Not yet. Tools are listed in the directory with their licence tiers. Online scoring will start only for instruments whose rights have been checked. Until then, each entry links to the official source.', go:'#tools'},
+    {k:['data','privacy','personal','confidential'], q:'What happens to my data?', a:'Do not upload identifiable data or participant records here. The forms do not store or send data yet. Our privacy and data confidentiality terms are on the Legal page.', go:'#legal-data'},
+    {k:['licen','copyright','can i use','reuse'], q:'Can I use these tools in my research?', a:'Each tool has its own licence. The Tools page shows the tier and the official link for each entry. Check the owner\'s terms before use. Some licences restrict commercial use, so read each one first.', go:'#tools'},
+    {k:['source','reference','paper','library','literature','journal'], q:'Where are the free resources?', a:'The Library lists free and open resources, including journal directories, archives and reporting guidelines, with links to each official site.', go:'#library'},
+    {k:['help','crisis','suicid','emergency','distress','hopeless'], q:'I need support now.', a:'If you are struggling, please reach Tele-MANAS on 14416 or 1-800-891-4416 (free, 24 hours, multilingual). In an emergency, call 112. This assistant cannot give medical or crisis help.', go:'#tools'},
+    {k:['diagnos','am i depressed','do i have','medical'], q:'Can you diagnose me?', a:'No. This site and assistant cannot diagnose or treat any condition. A qualified professional can help you understand your symptoms.', go:'#tools'},
+    {k:['human','person','agent','speak to'], q:'Can I speak to a person?', a:'Yes. Use the Start an enquiry page, and a person will respond within about two working days.', go:'#book'}
+  ];
+  var FALLBACK = 'I do not have a verified answer to that. Please use the enquiry page so a person can respond, or browse the Tools and Library pages.';
+  var log = document.getElementById('bot-log');
+  var bot = document.getElementById('bot');
+  var launch = document.getElementById('bot-launch');
+
+  function addMsg(text, who, go){
+    var p = document.createElement('p');
+    if(who === 'u'){ p.className = 'bubble-u'; p.textContent = text; }
+    else { p.className = 'bubble-b'; p.textContent = text; }
+    log.appendChild(p);
+    if(go){
+      var a = document.createElement('a'); a.href = go; a.textContent = 'Open the relevant page'; a.style.display = 'block'; a.style.marginTop = '6px';
+      log.appendChild(a);
+    }
+    log.scrollTop = log.scrollHeight;
+  }
+  function answer(text){
+    var t = text.toLowerCase(), best = null, score = 0;
+    FAQ.forEach(function(item){
+      var s = 0;
+      item.k.forEach(function(w){ if(t.indexOf(w) !== -1){ s += 1; } });
+      if(s > score){ score = s; best = item; }
+    });
+    if(best){ addMsg(best.a, 'b', best.go); }
+    else { addMsg(FALLBACK, 'b', '#book'); }
+  }
+  function chips(){
+    var box = document.createElement('div'); box.className = 'chips';
+    FAQ.slice(0,6).forEach(function(item){
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = item.q;
+      b.addEventListener('click', function(){ addMsg(item.q, 'u'); addMsg(item.a, 'b', item.go); });
+      box.appendChild(b);
+    });
+    log.appendChild(box);
+  }
+  function openBot(){
+    bot.hidden = false; launch.setAttribute('aria-expanded','true'); startIdle();
+    if(!log.hasChildNodes()){
+      addMsg('Hello. I give scripted answers to common questions about the firm, the tools and the library. Choose a question or type one.', 'b');
+      chips();
+    }
+    document.getElementById('bot-input').focus();
+  }
+  function closeBot(){ clearTimeout(idleTimer); bot.hidden = true; launch.setAttribute('aria-expanded','false'); launch.focus(); }
+  launch.addEventListener('click', function(){ bot.hidden ? openBot() : closeBot(); });
+  document.getElementById('bot-close').addEventListener('click', closeBot);
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && !bot.hidden){ closeBot(); } });
+  document.getElementById('bot-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('bot-input');
+    var text = input.value.trim();
+    if(!text){ return; }
+    addMsg(text, 'u');
+    answer(text);
+    input.value = '';
+  });
+
+  // The assistant collapses to its launcher after about 15 seconds without visitor interaction.
+  // It never collapses while the pointer or keyboard focus is inside it; any interaction restarts the timer.
+  var idleTimer = null;
+  function startIdle(){
+    clearTimeout(idleTimer);
+    if(bot.hidden){ return; }
+    idleTimer = setTimeout(function(){
+      if(bot.matches(':hover') || bot.contains(document.activeElement)){ startIdle(); return; }
+      bot.hidden = true; launch.setAttribute('aria-expanded','false');
+    }, 15000);
+  }
+  ['pointerdown','keydown','input'].forEach(function(ev){ bot.addEventListener(ev, startIdle); });
+  // A greeting appears once per browser on first visit, then collapses if the visitor does not respond.
+  try {
+    if(!localStorage.getItem('bot-seen')){
+      setTimeout(function(){ if(bot.hidden){ openBot(); } try{ localStorage.setItem('bot-seen','1'); }catch(err){} }, 1500);
+    }
+  } catch(err){ /* storage unavailable: no automatic greeting */ }
+
+  route();
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
