@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Praxilogy mark">
+  <title>Praxilogy mark</title>
+  <polygon points="24,7 41,37 7,37" fill="none" stroke="#1c2b3a" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="24" cy="7" r="5" fill="#0f766e"/>
+  <circle cx="7" cy="37" r="5" fill="#d89b3c"/>
+  <circle cx="41" cy="37" r="5" fill="#1e3a5f"/>
+  <circle cx="24" cy="27" r="2.6" fill="#1c2b3a"/>
+</svg>
